@@ -1,0 +1,19 @@
+Empleado_ID,Nivel_Cortisol,Horas_Trabajo_Sem,Estado_Bienestar
+EMP-001,8,38,Equilibrado
+EMP-002,9,40,Relajado
+EMP-003,7,36,Equilibrado
+EMP-004,10,40,Saludable
+EMP-005,26,62,Burnout
+EMP-006,29,68,Sobrecarga
+EMP-007,25,60,Burnout
+EMP-008,30,65,Sobrecarga
+EMP-009,16,48,Tensión Leve
+EMP-010,18,50,Normal
+EMP-011,15,46,Tensión Leve
+EMP-012,17,49,Normal
+EMP-013,6,35,Saludable
+EMP-014,12,42,Relajado
+EMP-015,22,55,Sobrecarga
+EMP-016,32,70,Burnout
+EMP-017,20,53,Tensión Leve
+EMP-018,11,41,Normal
